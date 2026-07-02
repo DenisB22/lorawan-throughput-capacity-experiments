@@ -34,6 +34,3 @@ E01-E03 are represented mainly by experiment notes and SDR/helper scripts. E04-E
 
 Real LoRaWAN identifiers, AppKeys, session keys, API tokens and local infrastructure credentials must not be committed. The staged firmware files contain placeholder keys only.
 
-## Suggested repository name
-
-`lorawan-throughput-capacity-experiments`
